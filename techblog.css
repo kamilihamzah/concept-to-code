@@ -32,7 +32,7 @@ html, body {
     --highlight: #fbbf24; /* Warm yellow accent */
 }
 
-.temp {display: none;}
+.temp, .tps {display: none;}
 .red {background-color: red;}
 .yel {background-color: yellow;}
 .gr{background-color: gray;}

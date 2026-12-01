@@ -65,4 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const rect = el.getBoundingClientRect();
         if (rect.top < window.innerHeight) {
             el.style.transition = "none";
+ el.classList.add("is-visible");
+        }
+    });
            

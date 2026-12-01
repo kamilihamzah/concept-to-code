@@ -203,6 +203,38 @@ nav {padding: 10px 20px;}
     overflow-x: hidden; /* Prevents horizontal scrollbars on mobile */
 }
 
+/* Spacing for collapsible sections */
+.old-post {
+    margin: 28px 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+}
+
+.old-post h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.old-post p {
+    margin-bottom: 14px;
+    line-height: 1.7;
+}
+
+.extra-content {
+    margin-top: 12px;
+}
+
+.read-more-btn {
+    margin-top: 8px;
+    padding: 10px 20px;
+}
+/* Fade out the bottom of the preview text when collapsed */
+.old-post:not(.is-expanded) > p {
+    -webkit-mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
+}
+
+
 .old-post {
 max-width: 700px;
     margin: 10px auto;
@@ -219,6 +251,8 @@ max-width: 700px;
 .old-post.is-expanded .extra-content {
     display: block; padding: 20px 0;
 }
+
+
 .gree {background-color: green;}
 .read-more-btn {
     background: var(--highlight);

@@ -69,3 +69,38 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
            
+    // 2. Slide in everything below the screen as the user scrolls
+    const observerOptions = {
+        threshold: 0.15,
+        rootMargin: "0px 0px -40px 0px"
+    };
+
+    const scrollObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    animatedElements.forEach(el => {
+        if (!el.classList.contains("is-visible")) {
+            scrollObserver.observe(el);
+        }
+    });
+});
+
+// --- CONTINUE TO READ TOGGLE ---
+document.addEventListener("DOMContentLoaded", () => {
+    const readMoreButtons = document.querySelectorAll(".read-more-btn");
+
+    readMoreButtons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            const post = btn.closest(".old-post");
+            if (!post) return;
+            const isExpanded = post.classList.toggle("is-expanded");
+            btn.textContent = isExpanded ? "Show less" : "Continue to read";
+        });
+    });
+});

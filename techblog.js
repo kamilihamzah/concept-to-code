@@ -1,3 +1,14 @@
+// --- SCROLL-ONLY ANIMATION OBSERVER ---
+document.addEventListener("DOMContentLoaded", () => {
+    const animatedElements = document.querySelectorAll('.animate-on-scroll');
+
+    // 1. Instantly show anything already on screen (no blank space, no load animation)
+    animatedElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight) {
+            el.style.transition = "none";
+            el.classList.add
+
 document.addEventListener("DOMContentLoaded", () => {
     // --- SCROLL-ONLY ANIMATION OBSERVER ---
     const animatedElements = document.querySelectorAll(".animate-on-scroll");

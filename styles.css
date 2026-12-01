@@ -763,7 +763,7 @@ footer span {
     transition: opacity 0.2s;
     display: block !important; /* Ensures it overrides the 'none' rule */
 }
-/*
+
 .btn-cancel:hover {
     opacity: 1;
     text-decoration: underline;

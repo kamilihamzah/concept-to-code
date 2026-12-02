@@ -155,6 +155,8 @@ h2 {margin: 10px;}
     border-bottom: 2px solid var(--border);
 }
 
+@media {
+.toc-box {width : 95%;}
 .toc-box {padding : 10px;}
 .toc-list {
     list-style: none;

@@ -154,7 +154,7 @@ h2 {margin: 10px;}
     padding-bottom: 8px;
     border-bottom: 2px solid var(--border);
 }
-.toc-box {width : 55%; margin : 20px auto; flex-direction : row}
+.toc-box {width : 55%; margin : 20px auto; flex-direction : row;}
 @media {
 .toc-box {width : 95%; flex-direction : column;}
 .toc-box {padding : 10px;}

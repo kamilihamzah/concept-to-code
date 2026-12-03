@@ -156,7 +156,7 @@ h2 {margin: 10px;}
 }
 .toc-box {width : 55%; margin : 20px auto;}
 @media {
-.toc-box {width : 95%; flex-direction : coloumn;}
+.toc-box {width : 95%; flex-direction : column;}
 .toc-box {padding : 10px;}
 .toc-list {
     list-style: none;

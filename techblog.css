@@ -133,6 +133,8 @@ h2 {margin: 10px;}
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+.important-card h4 {padding: 10px 5px;}
+
 .dark-mode .important-card {
     /* Soft orange ambient glow for dark mode */
     box-shadow: 0 8px 25px rgba(249, 115, 22, 0.12), 

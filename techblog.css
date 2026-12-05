@@ -104,10 +104,12 @@ h2 {margin: 10px;}
 }
 
 .blog-takeaway p {
-    font-size: 0.95rem;
+    font-size: 24px;
     margin-bottom: 0;
 }
 
+
+.lh {line-height: 10px;}
 /* --- 1. DARK MODE VARIABLES --- */
 /* Add or update this in your main styles.css */
 .dark-mode {

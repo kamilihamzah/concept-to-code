@@ -817,7 +817,7 @@ footer span {
 }
 
 
-/* Dark mode adjustment 
+/* Dark mode adjustment */
 @media (prefers-color-scheme: dark) {
     .blog-button {
         background-color: transparent;

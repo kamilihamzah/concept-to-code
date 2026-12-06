@@ -135,7 +135,7 @@ h2 {margin: 10px;}
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-"important-card p {margin: 10px 0 5px;}
+.important-card p {margin: 10px 0 5px;}
 .important-card h4 {padding: 10px 5px;}
 
 .dark-mode .important-card {
@@ -195,9 +195,11 @@ h2 {margin: 10px;}
 }
 
 .faq-item {
-    margin-bottom: 25px;
+    margin: 20px 10px;
+    
 }
 
+.faq-3item {padding: 15px}
 
 .important-card h4 {
     color: var(--highlight);

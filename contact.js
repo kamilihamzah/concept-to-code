@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
     const PAYPAL_USERNAME = "YOUR_PAYPAL_USERNAME"; // Replace with your PayPal.me username
 

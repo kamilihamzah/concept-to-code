@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Tech Horizon</title>
+    <meta name="description" content="Get in touch with Tech Horizon and Concept to Code for questions, web development inquiries, or to support the developer.">
+
+    <link rel="icon" type="image/png" href="tab-icon.png">
+    <link rel="apple-touch-icon" href="tab-icon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="stylesheet" href="techblog.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <a href="index.html" class="logo-link"><h3>Tech<span>Horizon</span></h3></a>
+    </div>
+    <div class="nav-right">
+        <div class="theme" id="theme-track-container">
+            <button id="theme-icon-btn">☀️</button>
+        </div>
+    </div>
+</nav>
+
+<article>
+    <header class="blog-header">
+        <h2 class="blog-category">Contact</h2>
+        <h1>Get in Touch</h1>
+        <p class="blog-date">Questions, feedback, web projects, or supporting independent work.</p>
+    </header>
+
+    <section class="blog-content">
+        <h2>Direct Contact</h2>
+        <p>
+            For questions about any article, bug reports, or web development inquiries (<strong>From Scratch</strong> builds or <strong>Existing</strong> website fixes), reach out directly:
+        </p>
+
+        <div class="important-card contact-info-card">
+            <p><strong>Email:</strong> <a href="mailto:hamzah.kamili97@gmail.com">hamzah.kamili97@gmail.com</a></p>
+            <p class="contact-socials">
+                <strong>Socials:</strong>
+                <a href="https://www.linkedin.com/in/hamzah-kamili-44a550247" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                &middot;
+                <a href="https://www.instagram.com/design_web.hk" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </p>
+        </div>
+
+        <h2>Support the Developer</h2>
+        <p>
+            All guides on Tech Horizon are free to read. If a post saved you time or money and you want to support independent development, you can send a voluntary contribution using either option below.
+        </p>
+
+        <!-- Section 1: PayPal (USD) -->
+        <div class="payment-section">
+            <h3>PayPal (International / USD)</h3>
+            <p>Quick and secure support from outside India via PayPal.</p>
+            <a href="https://paypal.me/YOUR_PAYPAL_USERNAME" target="_blank" rel="noopener noreferrer" class="support-btn">
+                Support via PayPal
+            </a>
+        </div>
+
+        <!-- Section 2: UPI (INR) + Web3Forms Confirmation -->
+        <div class="payment-section">
+            <h3>UPI (India / INR)</h3>
+            <p>Send any amount directly via any UPI app (GPay, PhonePe, Paytm, BHIM):</p>
+            <p class="upi-id-box"><strong>UPI ID:</strong> your-upi-id@bank</p>
+
+            <p class="form-intro">After sending via UPI, submit the quick confirmation form below so it can be verified:</p>
+
+            <form action="https://api.web3forms.com/submit" method="POST" class="support-form">
+                <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                <input type="hidden" name="subject" value="New Developer Support (UPI)">
+
+                <div class="form-group">
+                    <label for="amount">Amount (INR) *</label>
+                    <input type="number" id="amount" name="amount" placeholder="e.g. 100" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Name (Optional)</label>
+                    <input type="text" id="name" name="name" placeholder="Your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="upi_ref">UPI Reference / UTR Number *</label>
+                    <input type="text" id="upi_ref" name="upi_reference" placeholder="12-digit UPI reference number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <button type="submit" class="support-btn">Submit Confirmation</button>
+            </form>
+        </div>
+    </section>
+</article>
+
+<footer>
+    <div class="footer-links">
+        <a href="techblog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; <span id="year"></span> Tech<span>Horizon</span>. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

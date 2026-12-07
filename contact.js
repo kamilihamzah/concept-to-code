@@ -1,6 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
-    const PAYPAL_USERNAME = "https://paypal.me/talentedtechguy"; // Replace with your PayPal.me username
+    const PAYPAL_USERNAME = "talentedtechguy";
 
     const tabPaypal = document.getElementById("tab-paypal");
     const tabUpi = document.getElementById("tab-upi");

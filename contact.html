@@ -37,12 +37,8 @@
         <p class="blog-date">Questions, feedback, web projects, or supporting independent work.</p>
     </header>
 
-    <section class="blog-content">
-        <h2>Direct Contact</h2>
-        <p>
-            For questions about any article, bug reports, or web development inquiries (<strong>From Scratch</strong> builds or <strong>Existing</strong> website fixes), reach out directly:
-        </p>
 
+    <section class="blog-content">
         <div class="important-card contact-info-card">
             <p><strong>Email:</strong> <a href="mailto:hamzah.kamili97@gmail.com">hamzah.kamili97@gmail.com</a></p>
             <p class="contact-socials">
@@ -53,66 +49,66 @@
             </p>
         </div>
 
-        <h2>Support the Developer</h2>
-        <p>
-            All guides on Tech Horizon are free to read. If a post saved you time or money and you want to support independent development, you can send a voluntary contribution using either option below.
-        </p>
+        <h2 class="support-heading">Support the <span>Developer</span></h2>
 
-        <!-- Section 1: PayPal (USD) -->
-        <div class="payment-section">
-            <h3>PayPal (International / USD)</h3>
-            <p>Quick and secure support from outside India via PayPal.</p>
-            <a href="https://paypal.me/YOUR_PAYPAL_USERNAME" target="_blank" rel="noopener noreferrer" class="support-btn">
-                Support via PayPal
-            </a>
-        </div>
+        <div class="support-card">
+            <!-- Payment Method Tabs -->
+            <div class="pay-tabs">
+                <button type="button" class="pay-tab active" id="tab-paypal">PayPal<br>(Global)</button>
+                <button type="button" class="pay-tab" id="tab-upi">UPI (India<br>Only)</button>
+            </div>
 
-        <!-- Section 2: UPI (INR) + Web3Forms Confirmation -->
-        <div class="payment-section">
-            <h3>UPI (India / INR)</h3>
-            <p>Send any amount directly via any UPI app (GPay, PhonePe, Paytm, BHIM):</p>
-            <p class="upi-id-box"><strong>UPI ID:</strong> your-upi-id@bank</p>
+            <!-- PAYPAL PANEL -->
+            <div class="pay-panel" id="panel-paypal">
+                <div class="amount-display" id="usd-display">$0</div>
 
-            <p class="form-intro">After sending via UPI, submit the quick confirmation form below so it can be verified:</p>
-
-            <form action="https://api.web3forms.com/submit" method="POST" class="support-form">
-                <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-                <input type="hidden" name="subject" value="New Developer Support (UPI)">
-
-                <div class="form-group">
-                    <label for="amount">Amount (INR) *</label>
-                    <input type="number" id="amount" name="amount" placeholder="e.g. 100" min="1" required>
+                <div class="amount-pills">
+                    <button type="button" class="amount-pill usd-pill" data-amount="5">$5</button>
+                    <button type="button" class="amount-pill usd-pill" data-amount="15">$15</button>
+                    <button type="button" class="amount-pill usd-pill" data-amount="20">$20</button>
                 </div>
 
-                <div class="form-group">
-                    <label for="name">Name (Optional)</label>
-                    <input type="text" id="name" name="name" placeholder="Your name">
+                <input type="number" id="usd-custom" class="card-input" placeholder="Or enter custom amount (USD)" min="1">
+
+                <a href="#" id="paypal-pay-btn" class="pay-action-btn disabled" target="_blank" rel="noopener noreferrer">
+                    Pay with PayPal
+                </a>
+            </div>
+
+            <!-- UPI PANEL -->
+            <div class="pay-panel hidden" id="panel-upi">
+                <div class="amount-display" id="inr-display">₹0</div>
+
+                <div class="amount-pills">
+                    <button type="button" class="amount-pill inr-pill" data-amount="100">₹100</button>
+                    <button type="button" class="amount-pill inr-pill" data-amount="300">₹300</button>
+                    <button type="button" class="amount-pill inr-pill" data-amount="700">₹700</button>
                 </div>
 
-                <div class="form-group">
-                    <label for="upi_ref">UPI Reference / UTR Number *</label>
-                    <input type="text" id="upi_ref" name="upi_reference" placeholder="12-digit UPI reference number" required>
+                <input type="number" id="inr-custom" class="card-input" placeholder="Or enter custom amount (INR)" min="1">
+
+                <div class="qr-wrapper">
+                    <!-- Replace qr-code.png with your exact QR image filename -->
+                    <img src="qr-code.png" alt="UPI QR Code" class="upi-qr-img">
+                    <p class="qr-caption">Scan to pay with any UPI App</p>
                 </div>
 
-                <div class="form-group">
-                    <label for="email">Email *</label>
-                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                <div class="upi-copy-box">
+                    <span id="upi-id-text">hkamili97@okhdfcbank</span>
+                    <button type="button" id="copy-upi-btn" class="copy-id-btn">COPY ID</button>
                 </div>
 
-                <button type="submit" class="support-btn">Submit Confirmation</button>
-            </form>
+                <form action="https://api.web3forms.com/submit" method="POST" class="upi-form">
+                    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                    <input type="hidden" name="subject" value="New Developer Support (UPI)">
+                    <input type="hidden" name="amount_inr" id="form-inr-amount" value="0">
+
+                    <input type="text" name="name" class="card-input" placeholder="Name (Optional)">
+                    <input type="email" name="email" class="card-input" placeholder="Email Address" required>
+                    <input type="text" name="upi_reference" class="card-input" placeholder="12-digit Transaction Ref Number" required>
+
+                    <button type="submit" class="pay-action-btn active-btn">Confirm UPI Support</button>
+                </form>
+            </div>
         </div>
     </section>
-</article>
-
-<footer>
-    <div class="footer-links">
-        <a href="techblog.html">Blog</a>
-        <a href="about.html">About</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-    </div>
-    <p>&copy; <span id="year"></span> Tech<span>Horizon</span>. All rights reserved.</p>
-</footer>
-
-</body>
-</html>
